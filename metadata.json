@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Chat App v1.18",
+  "description": "A high-performance modular chat application built with Lit, Vanilla JavaScript, and the Gemini API.",
+  "entryPoint": "index.html",
+  "requestFramePermissions": []
+}
